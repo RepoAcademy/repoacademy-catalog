@@ -1,0 +1,33 @@
+name: Validar catálogo
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          repository: RepoAcademy/repoacademy-spec
+          ref: 27f13e496673020090399bfc5f12c0a6fd8f1d5b
+          path: .catalog-spec
+          persist-credentials: false
+      - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38 # v6
+        with:
+          node-version: 24.20.0
+          package-manager-cache: false
+      - run: npm ci --ignore-scripts
+        working-directory: .catalog-spec
+      - run: npm run build
+        working-directory: .catalog-spec
+      - run: node --disallow-code-generation-from-strings .catalog-spec/scripts/verify-catalog.cjs catalog.json
