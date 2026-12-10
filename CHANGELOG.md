@@ -1,5 +1,5 @@
 # Histórico do catálogo
 
-## Candidato inicial
+## Catálogo 1.0.0
 
-- Primeira entrada preparada para Primeiros passos no RepoAcademy, versão educacional 0.1.0 e revisão ee4ca80.
+- Primeira entrada aprovada para Primeiros passos no RepoAcademy, versão educacional 0.1.0 e revisão ee4ca80.
