@@ -18,3 +18,9 @@
 - CUR010, CUR011, CUR015 e CUR016: o recorte não contém gabaritos, flashcards ou vídeos. CUR014: não houve reprodução de material de terceiros nas aulas deste recorte.
 
 O idealizador aprovou a inclusão desta revisão no catálogo e autorizou a publicação do repositório.
+
+## Proposta de atualização para 0.2.0
+
+A revisão `890a682cc05c6d9eb2171f73cedef0d4516fb21e` acrescenta a trilha ao curso existente e mantém os dois módulos, as quatro aulas e as respectivas revisões. A identidade, a autoria e a licença continuam as mesmas.
+
+Na proposta, `reviewedAt` registra a revisão técnica. O aceite de curadoria da nova revisão deve ser registrado pelo mantenedor antes do merge. O aceite acima se refere à versão 0.1.0.

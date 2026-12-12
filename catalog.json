@@ -1,6 +1,6 @@
 {
   "catalogSchemaVersion": "1.0.0",
-  "updatedAt": "2026-12-10T14:45:10Z",
+  "updatedAt": "2026-12-12T04:04:40Z",
   "entries": [
     {
       "source": {
@@ -8,11 +8,11 @@
         "repositoryId": "1491413998",
         "owner": "RepoAcademy",
         "repository": "course-repoacademy-guide",
-        "commitSha": "ee4ca800a5f5a6d429bb82858814621a2ea3a6d0"
+        "commitSha": "890a682cc05c6d9eb2171f73cedef0d4516fb21e"
       },
       "contentId": "guia-repoacademy",
       "schemaVersion": "1.0.0",
-      "contentVersion": "0.1.0",
+      "contentVersion": "0.2.0",
       "title": "Primeiros passos no RepoAcademy",
       "description": "Aprenda a importar um repositório de conteúdo, navegar pelas aulas e organizar sua biblioteca.",
       "language": "pt-BR",
@@ -27,7 +27,7 @@
         "guia",
         "primeiros passos"
       ],
-      "reviewedAt": "2026-12-10T14:45:10Z"
+      "reviewedAt": "2026-12-12T04:04:40Z"
     }
   ]
 }
