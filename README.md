@@ -4,7 +4,7 @@ Catálogo oficial com uma entrada para **Primeiros passos no RepoAcademy**. O ca
 
 ## Revisar a entrada
 
-`catalog.json` contém a projeção do manifesto do curso no SHA `890a682cc05c6d9eb2171f73cedef0d4516fb21e`. A revisão proposta e a decisão anterior estão em [CURATION.md](CURATION.md).
+`catalog.json` contém a projeção do manifesto do curso no SHA `890a682cc05c6d9eb2171f73cedef0d4516fb21e`. A data `reviewedAt` registra o aceite de curadoria. O histórico está em [CURATION.md](CURATION.md).
 
 O workflow usa o contrato do catálogo 1.0.0 e o verificador da revisão `27f13e496673020090399bfc5f12c0a6fd8f1d5b` de `RepoAcademy/repoacademy-spec`. A revisão fixa mantém a validação reproduzível no GitHub.
 

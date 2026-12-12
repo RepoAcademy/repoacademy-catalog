@@ -19,8 +19,8 @@
 
 O idealizador aprovou a inclusão desta revisão no catálogo e autorizou a publicação do repositório.
 
-## Proposta de atualização para 0.2.0
+## Atualização aprovada para 0.2.0
 
 A revisão `890a682cc05c6d9eb2171f73cedef0d4516fb21e` acrescenta a trilha ao curso existente e mantém os dois módulos, as quatro aulas e as respectivas revisões. A identidade, a autoria e a licença continuam as mesmas.
 
-Na proposta, `reviewedAt` registra a revisão técnica. O aceite de curadoria da nova revisão deve ser registrado pelo mantenedor antes do merge. O aceite acima se refere à versão 0.1.0.
+O idealizador aprovou a curadoria da revisão 0.2.0 e autorizou sua integração. O aceite foi registrado no catálogo em `2026-12-12T04:11:09Z`. A [integração do guia](https://github.com/RepoAcademy/course-repoacademy-guide/pull/1) preservou o SHA aprovado na branch principal.
