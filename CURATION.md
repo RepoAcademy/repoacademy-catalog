@@ -18,3 +18,9 @@
 - CUR010, CUR011, CUR015 e CUR016: o recorte não contém gabaritos, flashcards ou vídeos. CUR014: não houve reprodução de material de terceiros nas aulas deste recorte.
 
 O idealizador aprovou a inclusão desta revisão no catálogo e autorizou a publicação do repositório.
+
+## Atualização aprovada para 0.2.0
+
+A revisão `890a682cc05c6d9eb2171f73cedef0d4516fb21e` acrescenta a trilha ao curso existente e mantém os dois módulos, as quatro aulas e as respectivas revisões. A identidade, a autoria e a licença continuam as mesmas.
+
+O idealizador aprovou a curadoria da revisão 0.2.0 e autorizou sua integração. O aceite foi registrado no catálogo em `2026-12-12T04:11:09Z`. A [integração do guia](https://github.com/RepoAcademy/course-repoacademy-guide/pull/1) preservou o SHA aprovado na branch principal.
