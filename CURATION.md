@@ -24,3 +24,11 @@ O idealizador aprovou a inclusão desta revisão no catálogo e autorizou a publ
 A revisão `890a682cc05c6d9eb2171f73cedef0d4516fb21e` acrescenta a trilha ao curso existente e mantém os dois módulos, as quatro aulas e as respectivas revisões. A identidade, a autoria e a licença continuam as mesmas.
 
 O idealizador aprovou a curadoria da revisão 0.2.0 e autorizou sua integração. O aceite foi registrado no catálogo em `2026-12-12T04:11:09Z`. A [integração do guia](https://github.com/RepoAcademy/course-repoacademy-guide/pull/1) preservou o SHA aprovado na branch principal.
+
+## Atualização aprovada para 0.3.0
+
+O idealizador aprovou a curadoria da revisão `97bb0b1067241c6aab7a98c1eba6bc9969a4efe6` em 13/12/2026. O aceite foi registrado em `2026-12-13T12:09:31Z`. A versão preserva a trilha, os módulos, as quatro aulas, a autoria e a licença CC BY 4.0. Cada aula ganhou um questionário com duas questões e explicações, além de dois flashcards.
+
+O ensaio de M9 importou a revisão pelo catálogo candidato no Chrome, concluiu as quatro aulas, respondeu aos quatro questionários, estudou oito cartões e salvou uma revisão após o vencimento. O verificador compara a entrada com o manifesto público por SHA.
+
+Integre primeiro o [PR do guia](https://github.com/RepoAcademy/course-repoacademy-guide/pull/2), preservando o SHA aprovado, e depois a atualização do catálogo.
